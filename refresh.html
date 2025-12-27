@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stripe Refresh</title>
+    <style>
+        body { margin: 0; padding: 20px; font-family: Arial, sans-serif; }
+        .container { text-align: center; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Link Expired</h2>
+        <p>Your onboarding link has expired. Please try again.</p>
+        <p>Redirecting you back to the app...</p>
+    </div>
+    <script>
+        // Redirect to app after 1 second
+        setTimeout(() => {
+            window.location.href = 'places2rave://stripe/refresh';
+        }, 1000);
+    </script>
+</body>
+</html>
